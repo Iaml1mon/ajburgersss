@@ -1,0 +1,72 @@
+{
+  "inventory": [
+    {
+      "item": "Beef Patties",
+      "stock": 12,
+      "initial_stock": 12,
+      "unit": "pcs",
+      "low_threshold": 5
+    },
+    {
+      "item": "Buns",
+      "stock": 18,
+      "initial_stock": 18,
+      "unit": "pcs",
+      "low_threshold": 20
+    },
+    {
+      "item": "Cheese Slices",
+      "stock": 15,
+      "initial_stock": 15,
+      "unit": "pcs",
+      "low_threshold": 10
+    },
+    {
+      "item": "Lettuce",
+      "stock": 5,
+      "initial_stock": 5,
+      "unit": "heads",
+      "low_threshold": 5
+    },
+    {
+      "item": "Sauce",
+      "stock": 2,
+      "initial_stock": 2,
+      "unit": "bottles",
+      "low_threshold": 3
+    },
+    {
+      "item": "Oil",
+      "stock": 1,
+      "initial_stock": 1,
+      "unit": "gallon",
+      "low_threshold": 1
+    },
+    {
+      "item": "Drinks",
+      "stock": 24,
+      "initial_stock": 24,
+      "unit": "cans",
+      "low_threshold": 15
+    }
+  ],
+  "supplier_contacts": {
+    "Produce": "WhatsApp: +1 (555) 123-4567",
+    "Meat": "Call: +1 (555) 987-6543",
+    "Baking": "WhatsApp: +1 (555) 111-2222"
+  },
+  "burger_recipe": [
+    {
+      "item": "Beef Patties",
+      "qty": 1
+    },
+    {
+      "item": "Buns",
+      "qty": 1
+    },
+    {
+      "item": "Cheese Slices",
+      "qty": 1
+    }
+  ]
+}
